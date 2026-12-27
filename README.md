@@ -1,4 +1,7 @@
 <div align="center">
+  <img src="./Futuristic%20Cyan%20Circuitry%20Professional%20Banner.png" width="100%" alt="Priyanshu Kumar Banner" />
+</div>
+<div align="center">
   <!-- Banner: Aap apni Canva banner image yahan upload karke link daal sakte hain -->
   <!-- <img src="YOUR_BANNER_IMAGE_URL" width="100%" /> -->
 
